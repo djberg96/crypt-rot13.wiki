@@ -7,8 +7,7 @@ A library for performing simple character rotation (i.e. Caesar Cipher) encrypti
 gem install crypt-rot13
    
 ## Synopsis
-
-```
+```ruby
 require 'crypt/rot13' # crypt-rot13 also works
 
 # Rotate characters 3 places
