@@ -1,10 +1,12 @@
 ## Description
  
-A library for performing simple character rotation (i.e. Caesar Cipher) encryption. There are many like it, but this one is mine.
+A library for performing simple character rotation (i.e. Caesar Cipher) encryption.
+
+There are many like it, but this one is mine.
 
 ## Installation
 
-gem install crypt-rot13
+`gem install crypt-rot13`
    
 ## Synopsis
 ```ruby
